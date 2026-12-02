@@ -1,4 +1,4 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Combo Points
 ## Notes: Customizable tracker for Combo Points and other point-based resources.
 ## Author: iMatMan

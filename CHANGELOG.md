@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.2
+
+- Update for patch 12.1.7 (interface 120107).
+
 ## 2.0.1
 
 - Fix the preview showing no counter numbers after logging in, until a setting was changed.
